@@ -1,0 +1,5 @@
+,COVID,Normal,Lung_Opacity,Viral Pneumonia
+COVID,682,32,8,1
+Normal,27,1965,45,1
+Lung_Opacity,64,109,1030,0
+Viral Pneumonia,0,23,2,244

@@ -1,0 +1,13 @@
+{
+  "test_accuracy": 0.8894,
+  "test_auroc": 0.9854,
+  "normal_precision": 0.994,
+  "normal_recall": 0.7094,
+  "normal_f1": 0.8279,
+  "pneumonia_precision": 0.8512,
+  "pneumonia_recall": 0.9974,
+  "pneumonia_f1": 0.9185,
+  "macro_f1": 0.8732,
+  "weighted_f1": 0.8846,
+  "n_test_images": 624
+}

@@ -1,0 +1,7 @@
+label,precision,recall,f1,support
+COVID,0.8823,0.9433,0.9118,723
+Normal,0.923,0.9642,0.9431,2038
+Lung_Opacity,0.9493,0.8562,0.9003,1203
+Viral Pneumonia,0.9919,0.9071,0.9476,269
+macro avg,0.9366,0.9177,0.9257,4233
+weighted avg,0.9279,0.9263,0.9259,4233

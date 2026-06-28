@@ -1,0 +1,10 @@
+disease,auroc,target,tolerance,status
+effusion,0.8771,0.8771,+/-0.005,PASS
+atelectasis,0.7843,0.7843,+/-0.005,PASS
+lung_opacity,0.7104,0.7104,+/-0.005,PASS
+edema,0.8584,0.8584,+/-0.005,PASS
+cardiomegaly,0.8057,0.8057,+/-0.005,PASS
+pneumonia,0.7231,0.7231,+/-0.005,PASS
+consolidation,0.7797,0.7797,+/-0.005,PASS
+pneumothorax,0.8165,0.8165,+/-0.005,PASS
+MACRO,0.7944,0.7944,+/-0.005,PASS

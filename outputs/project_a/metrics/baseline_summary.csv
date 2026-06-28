@@ -1,0 +1,19 @@
+key,value
+val_accuracy,0.926293
+macro_f1,0.925703
+weighted_f1,0.925895
+per_class_f1.COVID,0.911765
+per_class_f1.Normal,0.943125
+per_class_f1.Lung_Opacity,0.90035
+per_class_f1.Viral Pneumonia,0.947573
+n_val_images,4233
+per_class_val_counts.COVID,723
+per_class_val_counts.Normal,2038
+per_class_val_counts.Lung_Opacity,1203
+per_class_val_counts.Viral Pneumonia,269
+n_missing_masks,0
+checkpoint_path,F:\PythonProject\Whole_thorasic\0\Chest_X-Ray\outputs\saved_models\best_model.pth
+established_date,2026-06-27
+normalization.mean,"[0.5, 0.5, 0.5]"
+normalization.std,"[0.5, 0.5, 0.5]"
+notes,Gotcha #6: non-ImageNet norm (0.5/0.5) applied — matches training; Gotcha #11: glob sorted before train_test_split — stable val split; Mask applied before normalization: img_masked = img * mask; Eval transform only: Resize(256) -> ToTensor -> (mask) -> Normalize

@@ -1,0 +1,12 @@
+metric,value,target,tolerance,status
+test_accuracy,0.8894,0.8894,0.005,PASS
+test_auroc,0.9854,0.9854,0.003,PASS
+normal_precision,0.994,,,
+normal_recall,0.7094,,,
+normal_f1,0.8279,0.83,0.02,PASS
+pneumonia_precision,0.8512,,,
+pneumonia_recall,0.9974,,,
+pneumonia_f1,0.9185,0.92,0.02,PASS
+macro_f1,0.8732,0.87,0.02,PASS
+weighted_f1,0.8846,,,
+n_test_images,624.0,,,

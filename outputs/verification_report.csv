@@ -1,0 +1,56 @@
+project,metric,target,tolerance,actual,status,note
+project_a,val_accuracy,,,0.926293,UNVERIFIED,"ESTABLISHED 2026-06-27. val_accuracy=0.9263 on 4,233-image sorted val split."
+project_a,per_class_precision_recall_f1,,,0.925703,UNVERIFIED,"ESTABLISHED 2026-06-27. macro_f1=0.9257. Per-class F1: COVID=0.9118, Normal=0.9431, Lung_Opacity=0.9003, Viral_Pneumonia=0.9476."
+project_a,confusion_matrix,,,3921,UNVERIFIED,ESTABLISHED 2026-06-27. Diagonal sum (correct)=3921/4233. Full 4x4 in confusion_matrix.csv.
+project_b,test_accuracy,0.8894,0.005,0.8894,PASS,"Test rows only (split='test', n=624). Verified: accuracy_score(true_label, pred_label) = 0.8894."
+project_b,test_auroc,0.9854,0.003,0.9854,PASS,"roc_auc_score(true_label, p_pneu) on test rows (n=624). Verified = 0.9854."
+project_b,normal_precision,0.99,0.02,0.994,PASS,Class 0 (Normal) precision on test set.
+project_b,normal_recall,0.71,0.02,0.7094,PASS,Class 0 (Normal) recall on test set.
+project_b,normal_f1,0.83,0.02,0.8279,PASS,Class 0 (Normal) F1 on test set.
+project_b,pneumonia_precision,0.85,0.02,0.8512,PASS,Class 1 (Pneumonia = BACTERIA+VIRUS) precision on test set.
+project_b,pneumonia_recall,1.0,0.02,0.9974,PASS,Class 1 recall on test set.
+project_b,pneumonia_f1,0.92,0.02,0.9185,PASS,Class 1 F1 on test set.
+project_b,macro_f1,0.87,0.02,0.8732,PASS,Macro-averaged F1 (unweighted mean of Normal and Pneumonia F1).
+project_b,traj_single_scan,1751,exact,1751,PASS,Patients with only one scan. Deterministic from predictions CSV.
+project_b,traj_stable_or_uncertain,1314,exact,1314,PASS,"Patients with ≥2 scans, stable or uncertain trajectory."
+project_b,traj_improved,11,exact,11,PASS,Patients showing improvement (Pneumonia→Normal trend).
+project_b,traj_worsened,5,exact,5,PASS,Patients showing worsening (Normal→Pneumonia trend).
+project_b,total_patients,3081,exact,3081,PASS,Total unique patients in longitudinal summary (all scan counts).
+project_c,checkpoint_size_mb,44.8,0.5,44.8,PASS,File size sanity: confirms the correct (non-empty) checkpoint is loaded.
+project_c,test_scan_probs_rows,8458,exact,8458,PASS,"Row count must equal test split size (n=8,458 images)."
+project_c,auroc_effusion,0.8771,0.005,0.8771,PASS,"roc_auc_score(effusion, effusion_prob), mask y!=-1."
+project_c,auroc_atelectasis,0.7843,0.005,0.7843,PASS,
+project_c,auroc_lung_opacity,0.7104,0.005,0.7104,PASS,
+project_c,auroc_edema,0.8584,0.005,0.8584,PASS,
+project_c,auroc_cardiomegaly,0.8057,0.005,0.8057,PASS,
+project_c,auroc_pneumonia,0.7231,0.005,0.7231,PASS,
+project_c,auroc_consolidation,0.7797,0.005,0.7797,PASS,
+project_c,auroc_pneumothorax,0.8165,0.005,0.8165,PASS,
+project_c,macro_auroc,0.7944,0.005,0.7944,PASS,Mean of 8 per-disease AUROCs. Verified = 0.7944.
+project_c,disease_to_normal_total,305,exact,305,PASS,Total resolution events across all 8 diseases in test set.
+project_c,normal_to_disease_total,352,exact,352,PASS,Total onset events across all 8 diseases in test set.
+project_c,fluctuating_total,759,exact,759,PASS,Total fluctuating patient-disease pairs in test set.
+project_c,d2n_effusion,68,exact,68,PASS,
+project_c,d2n_atelectasis,27,exact,27,PASS,
+project_c,d2n_lung_opacity,34,exact,34,PASS,
+project_c,d2n_edema,52,exact,52,PASS,
+project_c,d2n_cardiomegaly,34,exact,34,PASS,
+project_c,d2n_pneumonia,54,exact,54,PASS,
+project_c,d2n_consolidation,12,exact,12,PASS,
+project_c,d2n_pneumothorax,24,exact,24,PASS,
+project_c,n2d_effusion,98,exact,98,PASS,
+project_c,n2d_atelectasis,45,exact,45,PASS,
+project_c,n2d_lung_opacity,43,exact,43,PASS,
+project_c,n2d_edema,55,exact,55,PASS,
+project_c,n2d_cardiomegaly,20,exact,20,PASS,
+project_c,n2d_pneumonia,52,exact,52,PASS,
+project_c,n2d_consolidation,31,exact,31,PASS,
+project_c,n2d_pneumothorax,8,exact,8,PASS,
+project_c,agreement_effusion_f1,0.404,0.01,0.404,PASS,F1 score for binary resolution (Improved vs not) on effusion. n=249.
+project_c,agreement_atelectasis_f1,0.111,0.01,0.111,PASS,n=121.
+project_c,agreement_lung_opacity_f1,0.15,0.01,0.15,PASS,n=111.
+project_c,agreement_edema_f1,0.343,0.01,0.343,PASS,n=151.
+project_c,agreement_cardiomegaly_f1,0.273,0.01,0.273,PASS,n=83.
+project_c,agreement_pneumonia_f1,0.161,0.01,0.161,PASS,n=141.
+project_c,agreement_consolidation_f1,0.154,0.01,0.154,PASS,n=55.
+project_c,agreement_pneumothorax_f1,0.214,0.01,0.214,PASS,n=62. SPARSE disease — interpret cautiously.

@@ -1,0 +1,5 @@
+label,precision,recall,f1,support
+Normal,0.994,0.7094,0.8279,234
+Pneumonia,0.8512,0.9974,0.9185,390
+macro avg,0.9226,0.8534,0.8732,624
+weighted avg,0.9048,0.8894,0.8846,624
